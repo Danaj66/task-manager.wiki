@@ -1,0 +1,13 @@
+### Treniranje YOLO
+
+fsdfdsfsdfsdfsdfsdfsdf
+fsdfdsfsdfsdfsdfsdfsdf
+fsdfdsfsdfsdfsdfsdfsdf
+fsdfdsfsdfsdfsdfsdfsdf
+
+### Prepoznanje namena pešca
+
+fsdfdsfsdfsdfsdfsdfsdf
+fsdfdsfsdfsdfsdfsdfsdf
+fsdfdsfsdfsdfsdfsdfsdf
+fsdfdsfsdfsdfsdfsdfsdf
